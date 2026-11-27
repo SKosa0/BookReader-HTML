@@ -1,8 +1,5 @@
 ## 概要
 
-https://skosa0.github.io/index.html
-GitHubPage版V5.1.5
-
 BookReader は、EPUBの小説や画像コミック書庫を、ブラウザ上で読むための単体HTML形式のリーダーです。HTMLファイルを開いて使用でき、通常の読書データや取り込んだ書籍ファイルは利用中の端末・ブラウザ内に保存されます。
 
 - 製作者：Kosa
